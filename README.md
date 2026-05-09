@@ -171,7 +171,7 @@ Create a `.env` file inside `/backend` with the following:
 
 ```env
 SUPABASE_URL=your_supabase_project_url
-SUPABASE_ANON_KEY=your_supabase_anon_key
+SUPABASE_SERVICE_KEY=your_supabase_anon_key
 JUDGE0_API_KEY=your_judge0_api_key
 PORT=3000
 ```
